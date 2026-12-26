@@ -1,4 +1,4 @@
-<<div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:176B87,100:42B7A5&height=190&section=header&text=Shreeja%20Karajagi&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Undergraduate&descAlignY=60&descSize=18"/>
 
