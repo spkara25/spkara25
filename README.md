@@ -1,12 +1,8 @@
-<!-- ======================== HEADER ======================== -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:176B87,100:42B7A5&height=190&section=header&text=Shreeja%20Karajagi&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Undergraduate%20(AI%20%26%20Robotics)&descAlignY=60&descSize=18"/>
+# Shreeja Karajagi
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=42B7A5&center=true&vCenter=true&width=720&lines=Aspiring+MLOps+%26+AI+Engineer;Java+Developer+%7C+Competitive+Programming;Robotics+%26+Cloud+Systems" alt="Profile headline"/>
-
-<br>
+### Aspiring MLOps & AI Engineer · Java Developer · Robotics & Cloud Systems
 
 ![VIT Chennai](https://img.shields.io/badge/VIT-Chennai-176B87?style=for-the-badge)
 ![B.Tech CSE](https://img.shields.io/badge/B.Tech-CSE%20(AI%20%26%20Robotics)-0B132B?style=for-the-badge)
