@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:176B87,100:42B7A5&height=190&section=header&text=Shreeja%20Karajagi&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Undergraduate&descAlignY=60&descSize=18"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=42B7A5&center=true&vCenter=true&width=720&lines=Aspiring+MLOps+and+AI+Engineer;Java+Developer+and+Competitive+Programming;Robotics+and+Cloud+Systems" alt="Profile headline"/>
-
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:176B87,100:42B7A5&height=150&section=header&text=Shreeja%20Karajagi&fontSize=48&fontColor=FFFFFF&fontAlignY=45&desc=Computer%20Science%20Undergraduate&descAlignY=72&descSize=18"/><br>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&height=35&duration=2600&pause=900&color=42B7A5&center=true&vCenter=true&width=720&lines=Aspiring+MLOps+and+AI+Engineer;Java+Developer+and+Competitive+Programming;Robotics+and+Cloud+Systems" alt="Profile headline"/>
+</div>
 </div>
 
 <p align="center">
