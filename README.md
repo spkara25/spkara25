@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/spkara25"><img src="https://img.shields.io/badge/GitHub-0B132B?style=flat-square&logo=github&logoColor=white"/></a>
   <a href="https://linkedin.com/in/shreeja-karajagi-819baa322"><img src="https://img.shields.io/badge/LinkedIn-176B87?style=flat-square&logo=linkedin&logoColor=white"/></a>
-  <a href="https://leetcode.com/spkara25"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
+  <a href="https://leetcode.com/shrekar06"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black"/></a>
   <a href="https://hackerrank.com/spkarajagi2006"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white"/></a>
   <a href="mailto:spkarajagi2006@gmail.com"><img src="https://img.shields.io/badge/Email-42B7A5?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://drive.google.com/file/d/1ygychDjm34v8Wh2g10y5W-tnTpW-uPVk/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-5C4D9D?style=flat-square&logo=readthedocs&logoColor=white"/></a>
